@@ -83,22 +83,18 @@ Output
  
 # Viva-Voce Questions
 
-•	What is a logic gate?
-
-•	What are the basic logic gates in digital electronics?
-
-•	What is the Boolean expression for an AND gate? An OR gate? A NOT gate?
-
-•	Why is the NOT gate also called an inverter?
-
-•	What is a universal gate, and how can NAND/NOR realize AND, OR, and NOT?
-
-•	What is the purpose of a Verilog testbench?
-
-•	Why is a VCD file generated?
-
-•	What is the purpose of ./simv?
-•	What is the purpose of DVE?
-•	What is the difference between simulation and synthesis?
-•	What is the difference between $dumpfile and $dumpvars?
-
+1. How many inputs and outputs does an AND gate have?
+2. What happens when both inputs of an OR gate are LOW?
+3. What is the output of a NOT gate when its input is 0?
+4. Can a NOT gate operate with two inputs?
+5. What is the difference between a positive logic level and a negative logic level?
+6. What are the two possible binary logic states?
+7. What is a truth table?
+8. How many input combinations are possible for a two-input logic gate?
+9. Which logic gate produces HIGH output only when all its inputs are HIGH?
+10. What is meant by RTL in Verilog?
+11. Which Verilog operator is used for logical AND?
+12. Which Verilog operator represents logical OR?
+13. How is inversion represented in Verilog HDL?
+14. Why is it important to test every possible input combination?
+15. What is the significance of the output waveform in digital circuit verification?
